@@ -1,0 +1,334 @@
+.item ,
+.itemtak{
+   padding: 0 20px;
+   background: #ddd;
+   overflow: hidden;
+   margin: 10px;
+   border-radius: 20px;
+   -webkit-border-radius: 20px;
+   -moz-border-radius: 20px;
+   -ms-border-radius: 20px;
+   -o-border-radius: 20px;
+   height: 230px;
+   cursor: pointer;
+}
+.item .tickets, .itemtak .tickets{
+    color: #fff;
+    padding: 6px 14px;
+    float: right;
+    margin-top: 10px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer
+}
+.item .tickets,
+.itemtak .tickets {background: #777}
+.item .booked {background: #3D71E9}
+.item .cancel {background: #DF5454}
+.itemtak{
+    background-color: red;
+}
+.itemtak span,
+.itemtak p,
+.itemtak h2{
+    color: #fff !important;
+
+}
+.item__right,  .item__left {
+    float: left;
+    padding: 22px 
+  } 
+  .item__right {
+    padding: 79px 5px 79px 50px;
+    margin-right: 20px;
+    position: relative;
+    height: 286px
+  }
+  .item__right .up__border,  .item__right .down__border {
+      padding: 14px 15px;
+      background-color: #fff;
+      border-radius: 50%;
+      position: absolute
+  }
+  .item__right .up__border {
+    top: -8px;
+    right: -35px;
+    
+  }
+  .item__right .down__border {
+    top:210px;
+    right: -35px;
+  }
+  .item__left .event {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 9px;
+  }
+.item__left {
+    width: 50%;
+    border-left: 3px dashed #999;
+  } 
+ .item__left .title {
+    direction: ltr;
+    text-align: left;
+    overflow: hidden;
+white-space: nowrap;
+    text-overflow: ellipsis;
+    color: #111;
+    font-size: 14px;
+  }
+.item__left .sce {
+    margin-top: 5px;
+   display: flex;
+   flex-direction: row-reverse;
+  }
+ .item__left .sce .icon, .item__left .sce p,
+ .item__left .loc .icon, .item__left.loc p{
+      float: left;
+      word-spacing: 5px;
+      letter-spacing: 1px;
+      color: #888;
+      margin-bottom: 10px;
+  }
+  .item__left .sce .icon, .item__left .loc .icon {
+    margin-right: 10px;
+    font-size: 20px;
+    color: #666
+  }
+  .item__left .loc {display: block}
+  .item__left p{
+    margin-bottom: 0;
+  }
+
+  .ttitle{
+    text-align: center;
+  }
+  .fix {clear: both}
+
+  /* Time Since and Date Text - Desktop defaults */
+  .timeSince {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 5px;
+  }
+
+  .timeSince span {
+    font-size: 14px;
+    color: #888;
+    word-spacing: 5px;
+    letter-spacing: 1px;
+  }
+
+  .dateText {
+    font-size: 14px;
+    margin: 0;
+  }
+
+  .num {
+    font-size: 40px;
+    text-align: left;
+    color: #111;
+    margin: 0;
+  }
+
+  .day {
+    color: #555;
+    font-size: 15px;
+    text-align: right;
+    margin: 0;
+  }
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+  .item,
+  .itemtak {
+    padding: 0 15px;
+    height: auto;
+    min-height: 200px;
+    margin: 10px 5px;
+  }
+
+  .item__right {
+    width: 25%;
+    padding: 40px 5px;
+    margin-right: 15px;
+  }
+
+  .num {
+    font-size: 36px !important;
+  }
+
+  .day {
+    font-size: 14px !important;
+  }
+
+  .item__left {
+    width: 65%;
+    padding: 15px 0 15px 15px;
+  }
+
+  .item__left .sce {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dateText {
+    font-size: 14px !important;
+    line-height: 1.5;
+  }
+
+  .item__left .sce .icon {
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+
+  .timeSince span {
+    font-size: 13px !important;
+  }
+
+  .item .tickets,
+  .itemtak .tickets {
+    font-size: 16px;
+    padding: 8px 16px;
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .item,
+  .itemtak {
+    padding: 0 10px;
+    min-height: 220px;
+    display: flex;
+    flex-direction: row;
+  }
+
+  .item__right {
+    width: 30%;
+    padding: 30px 5px;
+    margin-right: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .num {
+    font-size: 32px !important;
+    margin-bottom: 5px;
+    text-align: center !important;
+  }
+
+  .day {
+    font-size: 13px !important;
+    text-align: center !important;
+  }
+
+  .item__right .up__border,
+  .item__right .down__border {
+    padding: 12px 13px;
+  }
+
+  .item__right .up__border {
+    right: -28px;
+  }
+
+  .item__right .down__border {
+    top: auto;
+    bottom: -8px;
+    right: -28px;
+  }
+
+  .item__left {
+    width: 65%;
+    padding: 12px 0 12px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .item__left .sce {
+    margin-top: 8px;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .dateText {
+    font-size: 15px !important;
+    line-height: 1.5;
+    word-break: break-word;
+  }
+
+  .item__left .sce .icon {
+    font-size: 20px;
+  }
+
+  .timeSince {
+    margin-top: 8px;
+  }
+
+  .timeSince span {
+    font-size: 13px !important;
+    line-height: 1.5;
+    word-break: break-word;
+  }
+
+  .item .tickets,
+  .itemtak .tickets {
+    font-size: 15px !important;
+    padding: 10px 20px;
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .item,
+  .itemtak {
+    min-height: 240px;
+    padding: 0 8px;
+  }
+
+  .item__right {
+    width: 32%;
+    padding: 25px 3px;
+    margin-right: 8px;
+  }
+
+  .num {
+    font-size: 28px !important;
+  }
+
+  .day {
+    font-size: 12px !important;
+  }
+
+  .item__left {
+    width: 63%;
+    padding: 10px 0 10px 10px;
+  }
+
+  .dateText {
+    font-size: 14px !important;
+    line-height: 1.4;
+  }
+
+  .item__left .sce .icon {
+    font-size: 18px;
+  }
+
+  .timeSince span {
+    font-size: 13px !important;
+    line-height: 1.5;
+    display: block;
+    word-break: break-word;
+  }
+
+  .item .tickets,
+  .itemtak .tickets {
+    font-size: 14px !important;
+    padding: 8px 16px;
+    margin-top: 8px;
+  }
+}

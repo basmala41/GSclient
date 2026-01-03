@@ -1,0 +1,16 @@
+/* Fix Leaflet map display issues */
+.leaflet-container {
+    height: 100%;
+    width: 100%;
+    z-index: 1;
+  }
+  
+  .leaflet-pane,
+  .leaflet-tile,
+  .leaflet-marker-icon,
+  .leaflet-marker-shadow,
+  .leaflet-tile-container,
+  .leaflet-map-pane svg,
+  .leaflet-map-pane canvas {
+    z-index: 1;
+  }

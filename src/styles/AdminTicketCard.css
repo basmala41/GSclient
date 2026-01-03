@@ -1,0 +1,336 @@
+/* ========== FLIGHT TICKET CARD STYLE - 3D FLIP EFFECT ========== */
+/* Based on the original flight ticket design */
+
+#cardContainer {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+  height: 100px;
+  border-radius: 8px;
+  transform-origin: bottom;
+  margin: 10px auto;
+  cursor: pointer;
+  transition: height 0.9s;
+}
+
+#firstDisplay {
+  width: 100%;
+  height: 100px;
+  position: absolute;
+  background: #fff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 0px 20px;
+  flex-wrap: wrap;
+  backface-visibility: hidden;
+  box-shadow: 0px 0px 25px -1px rgba(0, 0, 0, 0.17);
+  align-items: center;
+}
+
+#firstDisplay p {
+  margin: 0;
+  color: #2d2d2d;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+#first {
+  width: 100%;
+  height: 100px;
+  position: absolute;
+  border-radius: 8px;
+  color: #000;
+  transform-origin: bottom;
+  transform-style: preserve-3d;
+  transition: 0.5s;
+  display: flex;
+}
+
+#firstTop {
+  width: 100%;
+  height: 100px;
+  position: absolute;
+  background: #ffffff;
+  backface-visibility: hidden;
+  border-radius: 8px;
+  box-shadow: 0px 0px 3px 0px rgba(132, 132, 132, 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+}
+
+#timecontainer {
+  display: flex;
+  padding-right: 10px;
+  padding-top: 14px;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+#timecontainer p {
+  color: #000;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  text-align: center;
+}
+
+#firstBehind {
+  width: 100%;
+  height: 100px;
+  position: absolute;
+  background: #fff;
+  transform-origin: center;
+  transform: rotate3d(1, 0, 0, -180deg);
+  backface-visibility: hidden;
+  border-radius: 8px;
+  border-top: 1px dashed #d1d1d1;
+  border-bottom: 1px dashed #d1d1d1;
+}
+
+#firstBehindDisplay {
+  width: 100%;
+  height: 100px;
+  position: absolute;
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px 23px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0px 11px 25px -1px rgba(0, 0, 0, 0.17);
+}
+
+#firstBehindRow {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 7px;
+  text-align: left;
+}
+
+#detail {
+  font-size: 15px;
+  color: rgb(69, 69, 69);
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+#detailLabel {
+  color: #686868;
+  font-size: 10px;
+  font-weight: 100;
+  margin-top: 2px;
+}
+
+#second {
+  width: 100%;
+  height: 50px;
+  position: absolute;
+  bottom: -2px;
+  transform-origin: bottom;
+  transform-style: preserve-3d;
+  transition: 0.2s;
+  border-radius: 8px;
+}
+
+#secondTop {
+  width: 100%;
+  height: 50px;
+  position: absolute;
+  background: rgb(231, 231, 231);
+  backface-visibility: hidden;
+  border-radius: 8px;
+}
+
+#secondBehind {
+  width: 100%;
+  height: 50px;
+  position: absolute;
+  background: #fff;
+  transform-origin: center;
+  transform: rotate3d(1, 0, 0, -180deg);
+  backface-visibility: hidden;
+  border-radius: 8px;
+  border-top: 1px dashed #d1d1d1;
+  border-bottom: 1px dashed #d1d1d1;
+}
+
+#secondBehindDisplay {
+  width: 100%;
+  height: 50px;
+  position: absolute;
+  background: #fff;
+  border-radius: 8px;
+  border-bottom: 1px dashed #d1d1d1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 23px;
+  box-shadow: 0px 11px 25px -1px rgba(0, 0, 0, 0.17);
+}
+
+#price {
+  color: #2d2d2d;
+  font-weight: bold;
+  font-size: 15px;
+  display: flex;
+  flex-direction: column;
+  margin-top: -2px;
+}
+
+#priceLabel {
+  color: #747474;
+  font-weight: 100;
+  font-size: 10px;
+  text-align: left;
+  margin-top: 2px;
+}
+
+#third {
+  width: 100%;
+  height: 50px;
+  position: absolute;
+  bottom: -2px;
+  transform-origin: bottom;
+  transform-style: preserve-3d;
+  transition: 0.2s;
+  border-radius: 8px;
+}
+
+#thirdTop {
+  width: 100%;
+  height: 50px;
+  position: absolute;
+  background: rgb(190, 190, 190);
+  backface-visibility: hidden;
+  border-radius: 8px;
+}
+
+#secondBehindBottom {
+  width: 100%;
+  height: 50px;
+  position: absolute;
+  background: #fff;
+  transform-origin: center;
+  transform: rotate3d(1, 0, 0, -180deg);
+  backface-visibility: hidden;
+  border-radius: 8px;
+  box-shadow: 0px 11px 25px -1px rgba(0, 0, 0, 0.17);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#button {
+  color: #2d2d2d;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 80px;
+  border: 1px solid #2d2d2d;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#button:hover {
+  background: #f5f5f5;
+  transform: scale(1.02);
+}
+
+/* Status colors - Closed (Gray) */
+.Closed #firstTop,
+.Closed #firstBehind,
+.Closed #firstBehindDisplay {
+  background: #f5f5f5;
+}
+
+.Closed #firstTop {
+  box-shadow: 0px 0px 3px 0px rgba(100, 100, 100, 0.2);
+}
+
+.Closed #button {
+  color: #666;
+  border-color: #666;
+}
+
+/* Status colors - Running (Orange/Red) */
+.Running #button {
+  color: #ff6b6b;
+  border-color: #ff6b6b;
+}
+
+.Running #firstTop {
+  background: #fff8f6;
+}
+
+/* Status colors - Open (Default Blue) */
+#button {
+  color: #2d2d2d;
+  border-color: #2d2d2d;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+  #cardContainer {
+    max-width: 100%;
+    margin: 10px 0;
+  }
+  
+  #firstDisplay,
+  #firstBehindDisplay {
+    padding: 0 15px;
+  }
+  
+  #firstDisplay p {
+    font-size: 13px;
+    -webkit-line-clamp: 2;
+  }
+  
+  #timecontainer p {
+    font-size: 14px;
+  }
+  
+  #detail {
+    font-size: 13px;
+  }
+  
+  #detailLabel,
+  #priceLabel {
+    font-size: 9px;
+  }
+  
+  #button {
+    padding: 8px 40px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  #firstDisplay p {
+    font-size: 12px;
+  }
+  
+  #timecontainer p {
+    font-size: 13px;
+  }
+  
+  #button {
+    padding: 8px 30px;
+    font-size: 13px;
+  }
+  
+  #detail {
+    font-size: 12px;
+  }
+}

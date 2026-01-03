@@ -1,0 +1,290 @@
+.container {
+    display: flex;
+font-family: "Alexandria", sans-serif ;
+min-height: 100vh;
+position: relative;
+}
+
+.sidebar {
+    width: 240px;
+    background-color: #ffffff;
+    border-right: 1px solid #e8eaed;
+    display: flex;
+    flex-direction: column;
+    padding: 16px 0;
+    transition: transform 0.3s ease;
+    z-index: 1000;
+}
+
+.sidebarNav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 0 8px;
+}
+
+.section {
+    margin-bottom: 8px;
+}
+
+.sectionTitle {
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #5f6368;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.navItem {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 12px;
+    border-radius: 24px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #3c4043;
+    transition: all 0.2s;
+}
+
+.navItemActive {
+    background-color: #e8f0fe;
+    color: #1a73e8;
+    font-weight: 500;
+}
+
+.navItem:hover {
+    background-color: #f1f3f4;
+}
+
+.mainContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    height: 64px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e8eaed;
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    gap: 24px;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 22px;
+    font-weight: 400;
+    color: #3c4043;
+}
+
+.headerActions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.welcomeText {
+    color: #3c4043;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #1a73e8;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.logoutButton {
+    padding: 8px 16px;
+    background-color: #d93025;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.contentArea {
+    flex: 1;
+    padding: 24px;
+    background-color: #f8f9fa;
+}
+.navButton {
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+}
+.btn{
+    background-color: transparent;
+    border: 1px solid #1a73e8;
+    padding: 10px 25px;
+    border-radius: 18px;
+    -webkit-border-radius: 18px;
+    -moz-border-radius: 18px;
+    -ms-border-radius: 18px;
+    -o-border-radius: 18px;
+}
+.btn:hover{
+    background-color: #1a73e8;
+    color: #fff;
+    cursor: pointer;
+}
+.btn:hover a{
+    color: #fff !important;
+}
+
+/* ========== HAMBURGER MENU ========== */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.hamburger:hover {
+    background-color: #f1f3f4;
+}
+
+.hamburger span {
+    display: block;
+    width: 24px;
+    height: 3px;
+    background-color: #3c4043;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+
+/* ========== MOBILE OVERLAY ========== */
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.overlay.active {
+    opacity: 1;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 1024px) {
+    .header {
+        padding: 0 16px;
+    }
+    
+    .logo {
+        font-size: 18px;
+    }
+    
+    .welcomeText {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+    
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        transform: translateX(-100%);
+        box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+    }
+    
+    .sidebar.open {
+        transform: translateX(0);
+    }
+    
+    .overlay {
+        display: block;
+    }
+    
+    .mainContent {
+        width: 100%;
+    }
+    
+    .header {
+        padding: 0 12px;
+    }
+    
+    .logo {
+        font-size: 14px;
+        flex: 1;
+    }
+    
+    .welcomeText {
+        display: none;
+    }
+    
+    .headerActions {
+        gap: 8px;
+    }
+    
+    .logoutButton {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        height: 56px;
+        padding: 0 8px;
+    }
+    
+    .logo {
+        font-size: 12px;
+    }
+    
+    .logoutButton {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+    
+    .navItem {
+        font-size: 13px;
+        gap: 12px;
+        padding: 6px 10px;
+    }
+    
+    .sectionTitle {
+        font-size: 12px;
+    }
+}
